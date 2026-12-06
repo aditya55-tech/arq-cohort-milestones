@@ -8,7 +8,7 @@
 
 `deliveries/<team-slug>/month-<n>.md`, and nothing else.
 
-## In our own words
+## Summary
 
 <!-- What did you deliver this month, and what should the mentor try first? -->
 
@@ -20,7 +20,7 @@
 
 - [ ] Opened at least 2 days before the Build Day
 - [ ] Links to our repository at a specific commit or tag
-- [ ] Every row from this month's approved plan is present (no partial delivery)
+- [ ] Standard deliverables show what changed this month, and every feature from this month's approved plan is present (no partial delivery)
 - [ ] Mentor can follow the README and run the agent and the tests
 - [ ] Changes from the plan and blockers are listed
 - [ ] Decision notes are in our repository and written by us

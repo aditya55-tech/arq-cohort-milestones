@@ -6,7 +6,7 @@ How to use this template
 2. Fill it in. Delete these comments.
 3. Open a pull request titled "Delivery: <team name>, Month <n>" that adds only this file.
 4. Submit at least 2 days before the Build Day.
-Write in your own words.
+AI can help you write this. Make sure it is accurate and every member can explain it.
 -->
 
 ## Team and month
@@ -19,11 +19,17 @@ Write in your own words.
 
 ## Deliverables
 
-<!-- Copy this month's rows from your approved plan. Every row must be done: partial delivery is not accepted. -->
+<!--
+Standard deliverables: for 0b to 0e, link to what CHANGED this month (a new README section,
+new tests, this month's post, this month's decision notes), not the whole thing again.
+Keep 0a (licence) only in month 2; delete that row in later months.
+Then copy this month's features from your approved plan.
+Every row must be done: partial delivery is not accepted.
+-->
 
 | # | Deliverable | Where (file or link) | How to test |
 |---|---|---|---|
-| 0a | Licence | | |
+| 0a | Licence (month 2 only) | | |
 | 0b | Documentation | | |
 | 0c | Testing guide | | |
 | 0d | Short write-up | | |

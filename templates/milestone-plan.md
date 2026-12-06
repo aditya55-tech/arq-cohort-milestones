@@ -5,7 +5,8 @@ How to use this template
 1. Copy this file to plans/<team-slug>.md
 2. Fill in every section. Delete these comments and the example rows.
 3. Open a pull request titled "Plan: <team name>" that adds only this file.
-Write in your own words. Be specific: every deliverable needs a way to check it.
+AI can help you write this. Make sure it is accurate and every member can explain it.
+Be specific: every deliverable needs a way to check it.
 -->
 
 ## Team
@@ -49,51 +50,52 @@ Write in your own words. Be specific: every deliverable needs a way to check it.
 -
 -
 
+## Standard deliverables
+
+<!--
+These apply to every monthly delivery from month 2 to month 6. Write them ONCE, here:
+say what each one means for YOUR project and how a mentor can check it.
+The italic examples are a starting point; replace them with your own.
+0a (licence) is checked once, in month 2. 0b to 0e are checked every month:
+each delivery links to what changed that month.
+-->
+
+| # | Deliverable | Specification | How to verify |
+|---|---|---|---|
+| 0a | Licence | MIT or Apache 2.0, added in month 2 | Licence file present (checked once, in month 2) |
+| 0b | Documentation | *Example: a README with setup steps and how to run the agent, kept up to date as features are added* | *Example: mentor follows the README on a fresh machine and the agent runs* |
+| 0c | Testing guide | *Example: tests for the core functions, with instructions for running them; new features get new tests* | *Example: mentor runs the tests and they pass* |
+| 0d | Short write-up | *Example: a short post each month on what was built, usable for the ArQ and ISTE showcase* | *Example: post linked in the delivery report* |
+| 0e | Decision notes | *Example: a note for each significant design choice made that month: what was chosen, what was rejected, why, and the tradeoff* | *Example: notes present in the repository* |
+
 ## Deliverables by month
 
 <!--
-One table per month. Rows 0a to 0e are standard and appear in EVERY month.
-After them, add your own features, numbered 1, 2, 3...
+Month 1's hand-in is this plan, as a pull request (Gate 1). Milestone deliveries start in month 2.
+Months 2 to 5: your own features only, as many rows as you need, numbered 1, 2, 3...
+The standard deliverables above apply every month, so don't repeat them here.
+Month 6 has no new features: it is the final evaluation package.
 "How to verify" must be something a mentor can actually do and see the result of.
 
-The suggested stages below are a path, not a rule. You can reorder, merge or replace
+The month names below are a suggested path, not a rule. Rename, reorder, merge or replace
 them. Your mentor approves your choice when approving this plan (Gate 1).
 
 Delete the two italic example rows once you have added your own.
 -->
 
-### Month 1: Design and setup
-
-| # | Deliverable | Specification | How to verify |
-|---|---|---|---|
-| 0a | Licence | A licence in the repository | Licence file present |
-| 0b | Documentation | A README with setup steps and how to run the agent, plus comments in the code where needed | Mentor follows the README on a fresh machine and the agent runs |
-| 0c | Testing guide | Tests for the core functions, and instructions for running them | Mentor runs the tests and they pass |
-| 0d | Short write-up | A short post on what was built this month, usable for the ArQ and ISTE showcase | Post linked in the delivery report |
-| 0e | Decision notes | A note for each significant design choice made this month: what was chosen, what was rejected, why, and the tradeoff | Notes present in the repository |
-| 1 | *Example (research assistant): Paper summary* | *Given a link to a research paper, the agent returns a summary of its key claims, each pointing to the section it came from* | *Run it on 3 papers; every claim matches the section it cites* |
-| 2 | *Example (code review assistant): Pull request review* | *The agent reviews a pull request and comments on bugs it finds, with a suggested fix for each* | *Run it on a pull request with 3 planted bugs; it flags at least 2 with a sensible fix* |
-
 ### Month 2: Core agent
 
+<!-- Your agent does its main job, start to finish, for one simple case. -->
+
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 0a | Licence | | |
-| 0b | Documentation | | |
-| 0c | Testing guide | | |
-| 0d | Short write-up | | |
-| 0e | Decision notes | | |
-| 1 | | | |
+| 1 | *Example (research assistant): Paper summary* | *Given a link to a research paper, the agent returns a summary of its key claims, each pointing to the section it came from* | *Run it on 3 papers; every claim matches the section it cites* |
+| 2 | *Example (code review assistant): Pull request review* | *The agent reviews a pull request and comments on bugs it finds, with a suggested fix for each* | *Run it on a pull request with 3 planted bugs; it flags at least 2 with a sensible fix* |
 
 ### Month 3: Safe and private
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 0a | Licence | | |
-| 0b | Documentation | | |
-| 0c | Testing guide | | |
-| 0d | Short write-up | | |
-| 0e | Decision notes | | |
 | 1 | | | |
 
 ### Month 4: Real-world testing
@@ -102,36 +104,17 @@ Delete the two italic example rows once you have added your own.
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 0a | Licence | | |
-| 0b | Documentation | | |
-| 0c | Testing guide | | |
-| 0d | Short write-up | | |
-| 0e | Decision notes | | |
 | 1 | | | |
 
 ### Month 5: Improve and deploy
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 0a | Licence | | |
-| 0b | Documentation | | |
-| 0c | Testing guide | | |
-| 0d | Short write-up | | |
-| 0e | Decision notes | | |
 | 1 | | | |
 
-### Month 6: Final presentation
+### Month 6: Final package and pitch (Gate 3)
 
-<!-- This month also includes the final evaluation package (see below). -->
-
-| # | Deliverable | Specification | How to verify |
-|---|---|---|---|
-| 0a | Licence | | |
-| 0b | Documentation | | |
-| 0c | Testing guide | | |
-| 0d | Short write-up | | |
-| 0e | Decision notes | | |
-| 1 | | | |
+<!-- No new features this month. Keep the standard deliverables up to date and complete the final evaluation package below. -->
 
 ### Final evaluation package (month 6)
 
