@@ -53,7 +53,7 @@ From month 2, at least **2 days before** each Build Day:
 
 1. Copy [`templates/delivery.md`](templates/delivery.md) to `deliveries/<team-slug>/month-<n>.md`, for example `deliveries/paper-pals/month-2.md`.
 2. Fill it in. Link to your team repository at a specific **commit or tag**, so we all look at the same code.
-   See the [example month 2 delivery](examples/delivery-paper-pals-month-2.md) for what a finished one looks like.
+   See the example deliveries for [month 2](examples/delivery-paper-pals-month-2.md) and for [month 6](examples/delivery-paper-pals-month-6.md), the final package, to see what finished ones look like.
 3. Open a pull request titled `Delivery: <team name>, Month <n>`. Add **only** that file.
 4. The mentor reviews it before the Build Day and picks a file or pull request in your repository to ask about.
 
@@ -172,7 +172,8 @@ templates/
   delivery.md                  copy this for each monthly delivery
 examples/
   plan-paper-pals.md           a finished example plan (made-up team)
-  delivery-paper-pals-month-2.md   a finished example delivery
+  delivery-paper-pals-month-2.md   a finished example delivery (month 2)
+  delivery-paper-pals-month-6.md   a finished example final delivery (month 6)
 plans/<team-slug>.md           your plan
 deliveries/<team-slug>/month-<n>.md   your monthly deliveries
 .github/                       PR templates and reviewer assignments

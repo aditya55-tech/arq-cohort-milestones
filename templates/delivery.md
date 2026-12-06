@@ -24,6 +24,7 @@ Standard deliverables: for 0b to 0e, link to what CHANGED this month (a new READ
 new tests, this month's post, this month's decision notes), not the whole thing again.
 Keep 0a (licence) only in month 2; delete that row in later months.
 Then copy this month's features from your approved plan.
+Month 6 has no new features: delete the feature rows and fill in the final evaluation package at the end.
 Every row must be done: partial delivery is not accepted.
 -->
 
@@ -54,13 +55,15 @@ Example: "Claude drafted the parser; we rewrote the error handling." -->
 
 ## Month 6 only: final evaluation package
 
-<!-- Delete this section for months 2 to 5. -->
+<!-- Delete this section for months 2 to 5. In month 6, give a link or file for every item. -->
 
-- [ ] Working agent
-- [ ] Public GitHub repository (licence, setup instructions, no secrets)
-- [ ] Decision notes
-- [ ] Safety and privacy note
-- [ ] Testing report (what it was tested with, what worked, what failed, cost per task)
-- [ ] Technical report (4 to 6 pages)
-- [ ] 3-minute demo video
-- [ ] Final pitch ready
+| Item | Where (file or link) |
+|---|---|
+| Working agent | |
+| Public GitHub repository (licence, setup instructions, no secrets) | |
+| Decision notes | |
+| Safety and privacy note | |
+| Testing report (what it was tested with, what worked, what failed, cost per task) | |
+| Technical report (4 to 6 pages) | |
+| 3-minute demo video | |
+| Final pitch (5-minute live demo and pitch, plus Q&A) | |

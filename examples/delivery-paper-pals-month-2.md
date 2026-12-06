@@ -1,7 +1,7 @@
 # Delivery: Paper Pals, Month 2
 
 > **This is an example.** Paper Pals is a made-up team, so you can see what a finished monthly delivery looks like.
-> Start your own from [`templates/delivery.md`](../templates/delivery.md), not from this file. The matching plan is [`plan-paper-pals.md`](plan-paper-pals.md).
+> Start your own from [`templates/delivery.md`](../templates/delivery.md), not from this file. The matching plan is [`plan-paper-pals.md`](plan-paper-pals.md), and the final delivery is [`delivery-paper-pals-month-6.md`](delivery-paper-pals-month-6.md).
 
 ## Team and month
 
