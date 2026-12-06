@@ -11,6 +11,8 @@ Everything is submitted as a **pull request** (PR), so your mentor can review it
 
 > Dates in the cohort are tentative (about October 2026 to March 2027). They can shift for exams, college events or other reasons. ArQ and ISTE will announce each Build Day date.
 
+> **This repository will keep improving as the cohort goes on.** When details are confirmed (dates, credits, Build Day schedule), or when we change something based on your feedback, we update the README, templates and examples here and announce each change in the cohort group. Always copy the latest template. Plans that are already approved stay valid; you don't need to redo them.
+
 ---
 
 ## How it works
@@ -94,10 +96,10 @@ Milestones may be paused or rescheduled for exams or college events. ArQ and IST
 | Gate | When | What |
 |---|---|---|
 | **Gate 1** | End of month 1 | Your plan is approved. |
-| **Gate 2** | Before any real-user pilot | Safety review (see below). |
+| **Gate 2** | When you're ready for real users | A flexible safety check with your mentor (see below). |
 | **Gate 3** | Month 6 | Final evaluation by the mentor panel. ISTE publishes the results. |
 
-**Gate 2, the safety review.** Before real people use your agent, the mentors check:
+**Gate 2, the safety check.** When your team is ready to let real people use your agent, go through this checklist with your mentor, at any Build Day or in office hours. It is **guidance, not pass or fail**, and it does not affect whether a milestone is accepted. The mentor will point out anything to improve; the only things that must be fixed before a pilot are handling real personal data without permission and exposed API keys.
 
 - **Loop limits:** a maximum number of steps or retries, and it stops and alerts a human after repeated failures.
 - **Secrets:** API keys are in `.env` or a secrets manager, never in code, screenshots or chat.
@@ -122,7 +124,7 @@ You can reorder, merge or replace these in your plan. The mentor approves your c
 | 5 | Improve and deploy |
 | 6 | Final package and pitch (Gate 3) |
 
-What stays the same for every team: the plan in month 1 (Gate 1), one milestone a month from month 2 to month 5, Gate 2 before any real-user pilot, and the final package in month 6 (Gate 3).
+What stays the same for every team: the plan in month 1 (Gate 1), one milestone a month from month 2 to month 5, a flexible safety check (Gate 2) before any real-user pilot, and the final package in month 6 (Gate 3).
 
 ---
 
