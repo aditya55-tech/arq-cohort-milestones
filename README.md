@@ -35,6 +35,7 @@ Plan PR     ──►    Delivery PR  ──►  Build Day  ──►    Deliver
 2. Copy [`templates/milestone-plan.md`](templates/milestone-plan.md) to `plans/<team-slug>.md`.
    The team slug is your team name in lowercase with hyphens, for example `paper-pals`.
 3. Fill in every section. Delete the example rows and the instructions in `<!-- comments -->`.
+   Not sure what a good plan looks like? See the [example plan](examples/plan-paper-pals.md) from a made-up team.
 4. Open a pull request titled `Plan: <team name>`. Add **only** your plan file.
 5. Your mentor reviews it and may ask for changes. When the mentor approves and merges it, you have passed **Gate 1**.
 
@@ -50,6 +51,7 @@ From month 2, at least **2 days before** each Build Day:
 
 1. Copy [`templates/delivery.md`](templates/delivery.md) to `deliveries/<team-slug>/month-<n>.md`, for example `deliveries/paper-pals/month-2.md`.
 2. Fill it in. Link to your team repository at a specific **commit or tag**, so we all look at the same code.
+   See the [example month 2 delivery](examples/delivery-paper-pals-month-2.md) for what a finished one looks like.
 3. Open a pull request titled `Delivery: <team name>, Month <n>`. Add **only** that file.
 4. The mentor reviews it before the Build Day and picks a file or pull request in your repository to ask about.
 
@@ -166,6 +168,9 @@ CODE_OF_CONDUCT.md
 templates/
   milestone-plan.md            copy this for your plan
   delivery.md                  copy this for each monthly delivery
+examples/
+  plan-paper-pals.md           a finished example plan (made-up team)
+  delivery-paper-pals-month-2.md   a finished example delivery
 plans/<team-slug>.md           your plan
 deliveries/<team-slug>/month-<n>.md   your monthly deliveries
 .github/                       PR templates and reviewer assignments

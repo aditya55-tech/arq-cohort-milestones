@@ -54,7 +54,7 @@ Example: "Claude drafted the parser; we rewrote the error handling." -->
 
 ## Month 6 only: final evaluation package
 
-<!-- Delete this section for months 1 to 5. -->
+<!-- Delete this section for months 2 to 5. -->
 
 - [ ] Working agent
 - [ ] Public GitHub repository (licence, setup instructions, no secrets)
