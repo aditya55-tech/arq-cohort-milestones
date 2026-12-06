@@ -13,6 +13,8 @@
 
 ## Deliverables
 
+All file paths below are in our team repository at the tag above.
+
 | # | Deliverable | Where (file or link) | How to test |
 |---|---|---|---|
 | 0a | Licence (month 2 only) | `LICENSE` (MIT) | The file is in the repository root |

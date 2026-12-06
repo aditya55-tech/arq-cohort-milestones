@@ -14,6 +14,8 @@
 
 ## Deliverables
 
+All file paths below are in our team repository at the tag above.
+
 | # | Deliverable | Where (file or link) | How to test |
 |---|---|---|---|
 | 0b | Documentation | `README.md`: final setup steps, plus a new "Deploying" section | Follow the README on a fresh laptop; the agent runs locally and the deploy steps work |
