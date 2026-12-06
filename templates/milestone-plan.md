@@ -100,7 +100,7 @@ Delete the two italic example rows once you have added your own.
 
 ### Month 4: Real-world testing
 
-<!-- Real users or real data, as your project allows. Gate 2 (safety review) must be passed before any real-user pilot. -->
+<!-- Real users or real data, as your project allows. Before any real-user pilot, go through the Gate 2 safety check with your mentor. -->
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
@@ -134,7 +134,7 @@ Delete the two italic example rows once you have added your own.
 These apply to every team and are not up for change:
 
 - **Gate 1:** this plan is approved by the mentor, at the end of month 1.
-- **Gate 2:** safety review before any real-user pilot. It checks loop limits, secret handling, human approval for risky actions, a way to switch the agent off, and sandboxing where the tools need it.
+- **Gate 2:** a flexible safety check with your mentor before real people use your agent, at any Build Day or office hours. It covers loop limits, secret handling, human approval for risky actions, a way to switch the agent off, and sandboxing where the tools need it. It is guidance, not pass or fail; only real personal data and exposed keys must be fixed before a pilot.
 - **Gate 3:** final evaluation in month 6 by the mentor panel. ISTE publishes the results.
 
 ## Changes to this plan

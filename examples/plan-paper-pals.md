@@ -82,7 +82,7 @@ The agent never reads the web directly. It can only call our three MCP tools, an
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 1 | Student pilot | After Gate 2, 10 final-year students use it on their own topics; we record anonymous feedback | Testing report with all 10 sessions: what worked, what failed, and cost per summary |
+| 1 | Student pilot | After the Gate 2 safety check, 10 final-year students use it on their own topics; we record anonymous feedback | Testing report with all 10 sessions: what worked, what failed, and cost per summary |
 | 2 | Top 3 fixes | Fix the three biggest problems the pilot found | Each fix linked to the feedback that caused it; the original failing case now works |
 
 ### Month 5: Improve and deploy
@@ -114,7 +114,7 @@ No new features. We keep the standard deliverables up to date and complete the f
 These apply to every team and are not up for change:
 
 - **Gate 1:** this plan is approved by the mentor, at the end of month 1.
-- **Gate 2:** safety review before any real-user pilot. It checks loop limits, secret handling, human approval for risky actions, a way to switch the agent off, and sandboxing where the tools need it.
+- **Gate 2:** a flexible safety check with your mentor before real people use your agent, at any Build Day or office hours. It covers loop limits, secret handling, human approval for risky actions, a way to switch the agent off, and sandboxing where the tools need it. It is guidance, not pass or fail; only real personal data and exposed keys must be fixed before a pilot.
 - **Gate 3:** final evaluation in month 6 by the mentor panel. ISTE publishes the results.
 
 ## Changes to this plan
