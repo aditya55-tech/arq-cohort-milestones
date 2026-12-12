@@ -21,6 +21,7 @@ Go through this before you open a pull request.
 - [ ] Every deliverable has a specification and a **how to verify** a mentor can actually do.
 - [ ] The two example rows are deleted.
 - [ ] Our team repository is linked and shared with the mentors.
+- [ ] Our original ideathon presentation is linked, and anyone with the link can view it.
 
 ## Monthly delivery
 
