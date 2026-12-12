@@ -23,6 +23,7 @@
 - [ ] Months 2 to 5 each have our own features, each with a way to verify
 - [ ] Month 6 is the final evaluation package, with no new features
 - [ ] Out of scope is filled in
+- [ ] Our ideathon presentation is linked and anyone with the link can view it
 - [ ] Example rows are deleted
 - [ ] No keys, coupon codes or personal data
 - [ ] Every member has read the plan
