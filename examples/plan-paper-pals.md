@@ -11,6 +11,7 @@
 | **Track** | Research & Code Assistants |
 | **Team lead** | Member A (`@member-a`) |
 | **Team repository** | https://github.com/example/paper-pals |
+| **Ideathon presentation** | https://example.com/paper-pals-ideathon-slides |
 
 | Member | GitHub handle |
 |---|---|

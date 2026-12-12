@@ -17,6 +17,7 @@ Be specific: every deliverable needs a way to check it.
 | **Track** | <!-- Safe & Controlled AI / Private & Verifiable AI / Research & Code Assistants / Campus & Industrial Operations / Open Innovation --> |
 | **Team lead** | <!-- name and GitHub handle --> |
 | **Team repository** | <!-- link --> |
+| **Ideathon presentation** | <!-- link to the slides your team presented at the ideathon. Anyone with the link must be able to view them. --> |
 
 | Member | GitHub handle |
 |---|---|
